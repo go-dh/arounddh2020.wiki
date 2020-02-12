@@ -12,6 +12,6 @@ To get started with translating "Around DH 2020", first drop Quinn a note at qad
 * For each page (the pages in the root of your language's folder, and the pages in the *_posts* folder), replace *en* in `lang: en` in the frontmatter to the page with the two-letter code for your language.
 * You should set a custom permalink for each post, e.g. replacing `permalink: /en/kuronet` with `permalink: /es/kuronet`. You can also set a custom permalink for the about page (*about.md*), by adding, for instance, `permalink: /es/sobre-el-proyecto`.
 
-4. Translate the text in *about.md*, *index.html*, and the contents of the *_posts* folder. (*index.html* is the most important to make the site work, then *about.md*, then any number of entries in *_posts*.)
+4. Translate the text in *about.md*, *index.html*, and the contents of the *_posts* folder. (*index.html* is the most important to make the site work, then *about.md*, then any number of entries in *_posts*.) Be sure to add yourself as a co-author on all of the posts you translate!
 
 If you run into problems, please get in touch with Quinn at qad@stanford.edu!
